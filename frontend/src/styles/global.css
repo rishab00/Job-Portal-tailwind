@@ -1,0 +1,125 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #202b35;
+  background: #f8f9f7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  --ink: #202b35;
+  --muted: #738091;
+  --green: #173f35;
+}
+
+* { box-sizing: border-box; }
+body { min-width: 320px; min-height: 100vh; margin: 0; background: #f8f9f7; }
+button, input { font: inherit; }
+
+.jobs-page { width: min(1320px, 100%); margin: 0 auto; padding: 0 3.4rem; }
+
+.site-header {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e9ece8;
+}
+
+.brand { display: inline-flex; align-items: center; gap: 0.55rem; color: var(--ink); font: 800 1.3rem Manrope, sans-serif; letter-spacing: -0.07em; text-decoration: none; }
+.brand__mark { display: grid; width: 29px; height: 29px; place-items: center; border-radius: 9px; background: #173f35; color: #d2efb7; font-size: 1rem; letter-spacing: 0; }
+.site-header__note { color: #89938e; font-size: 0.78rem; }
+
+.jobs-hero {
+  position: relative;
+  display: flex;
+  min-height: 390px;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  margin: 2rem 0 3.3rem;
+  padding: 3.2rem 4.3rem;
+  border-radius: 20px;
+  background: #eaf0e7;
+}
+
+.jobs-hero__content { position: relative; z-index: 2; width: min(600px, 68%); }
+.eyebrow, .section-kicker { display: inline-flex; align-items: center; gap: 0.5rem; color: #648071; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.13em; }
+.eyebrow > span { width: 7px; height: 7px; border-radius: 50%; background: #77935b; box-shadow: 0 0 0 4px rgba(119, 147, 91, 0.13); }
+.jobs-hero h1 { margin: 1.05rem 0 0.8rem; color: #20362e; font: 700 clamp(2.4rem, 4vw, 3.45rem)/1.08 Manrope, sans-serif; letter-spacing: -0.065em; }
+.jobs-hero h1 em { color: #648071; font-style: normal; }
+.jobs-hero__content > p { margin: 0; color: #687971; font-size: 0.94rem; line-height: 1.6; }
+
+.job-search {
+  display: flex;
+  width: min(510px, 100%);
+  height: 54px;
+  align-items: center;
+  gap: 0.7rem;
+  margin-top: 1.65rem;
+  padding: 0 0.8rem 0 1rem;
+  border: 1px solid rgba(44, 70, 57, 0.1);
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(40, 63, 50, 0.07);
+}
+
+.job-search svg { width: 19px; height: 19px; flex: 0 0 19px; fill: none; stroke: #7e8c82; stroke-linecap: round; stroke-width: 1.7; }
+.job-search input { width: 100%; min-width: 0; border: 0; outline: 0; background: transparent; color: #26372f; font-size: 0.83rem; }
+.job-search input::placeholder { color: #9ba59e; }
+.job-search__hint { flex: 0 0 auto; padding: 0.27rem 0.4rem; border: 1px solid #ecefeb; border-radius: 5px; color: #9ba59e; font-size: 0.66rem; }
+
+.jobs-hero__art { position: absolute; top: 0; right: 1rem; width: 40%; height: 100%; overflow: hidden; }
+.art-orbit { position: absolute; top: 50%; left: 51%; border: 1px solid rgba(87, 117, 93, 0.15); border-radius: 50%; transform: translate(-50%, -50%) rotate(-28deg); }
+.art-orbit--outer { width: 380px; height: 250px; }
+.art-orbit--inner { width: 280px; height: 190px; transform: translate(-50%, -50%) rotate(32deg); }
+.art-note { position: absolute; top: 50%; left: 51%; width: 225px; padding: 1.4rem; border: 1px solid rgba(255,255,255,0.85); border-radius: 15px; background: rgba(255,255,255,0.82); box-shadow: 0 18px 38px rgba(47, 75, 52, 0.1); transform: translate(-50%, -50%) rotate(5deg); backdrop-filter: blur(5px); }
+.art-note > span { color: #7e9181; font-size: 0.55rem; font-weight: 700; letter-spacing: 0.14em; }
+.art-note strong { display: block; margin-top: 0.7rem; color: #344b3d; font: 700 1.27rem/1.2 Manrope, sans-serif; letter-spacing: -0.05em; }
+.art-note i { position: absolute; right: 1.1rem; bottom: 1.15rem; display: grid; width: 28px; height: 28px; place-items: center; border-radius: 50%; background: #173f35; color: #d2efb7; font-style: normal; }
+.art-spark { position: absolute; color: #9aaf7c; }
+.art-spark--one { top: 18%; right: 25%; font-size: 1.5rem; }
+.art-spark--two { bottom: 17%; left: 15%; color: #c19965; font-size: 1.2rem; }
+.art-dot { position: absolute; width: 9px; height: 9px; border-radius: 50%; background: #c1ceaa; }
+.art-dot--one { top: 26%; left: 13%; }
+.art-dot--two { right: 13%; bottom: 24%; width: 6px; height: 6px; background: #c99c61; }
+
+.job-listings { padding-bottom: 3.2rem; }
+.section-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-bottom: 1.2rem; }
+.section-kicker { color: #8a958c; font-size: 0.61rem; }
+.section-heading h2 { margin: 0.38rem 0 0; color: #26352e; font: 700 1.55rem Manrope, sans-serif; letter-spacing: -0.05em; }
+.listing-count { padding-bottom: 0.2rem; color: #929b94; font-size: 0.76rem; }
+.listing-count b { margin-left: 0.25rem; color: #738a69; }
+
+.site-footer { display: flex; justify-content: space-between; padding: 1.2rem 0 1.5rem; border-top: 1px solid #e6e9e5; color: #929b94; font-size: 0.72rem; }
+.site-footer > span:first-child { color: #4b6053; font: 800 0.9rem Manrope, sans-serif; letter-spacing: -0.06em; }
+
+@media (max-width: 850px) {
+  .jobs-page { padding: 0 1.5rem; }
+  .jobs-hero { min-height: 350px; padding: 2.5rem; }
+  .jobs-hero__content { width: 75%; }
+  .jobs-hero__art { right: -5rem; width: 45%; opacity: 0.65; }
+}
+
+@media (max-width: 600px) {
+  .jobs-page { padding: 0 1rem; }
+  .site-header { height: 64px; }
+  .site-header__note { font-size: 0.67rem; }
+  .jobs-hero { min-height: 390px; align-items: flex-start; margin: 1.2rem 0 2.3rem; padding: 2rem 1.4rem; }
+  .jobs-hero__content { width: 100%; }
+  .jobs-hero h1 { font-size: 2.45rem; }
+  .jobs-hero__content > p { max-width: 300px; font-size: 0.85rem; }
+  .job-search { height: 50px; margin-top: 1.35rem; }
+  .job-search__hint { display: none; }
+  .jobs-hero__art { top: auto; right: -1.2rem; bottom: -8.5rem; width: 80%; height: 220px; opacity: 0.75; }
+  .art-note { width: 185px; padding: 1rem; }
+  .art-note strong { font-size: 1.05rem; }
+  .section-heading { align-items: flex-start; flex-direction: column; gap: 0.4rem; margin-bottom: 1rem; }
+  .listing-count { padding: 0; }
+  .site-footer { gap: 0.5rem; font-size: 0.65rem; }
+}
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; } }
